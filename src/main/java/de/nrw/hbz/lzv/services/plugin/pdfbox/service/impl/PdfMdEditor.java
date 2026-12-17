@@ -439,7 +439,7 @@ public class PdfMdEditor extends de.nrw.hbz.lzv.services.impl.PdfMdEditor {
 
 	@Override
 	public String getHtml() {
-		resultBuffer.append(HtmlTemplate.getHtmlHead());
+		resultBuffer.append(HtmlTemplate.getHtmlHead("Ergebnis der PDF-Metadatenbearbeitung mit PDFBox — ValiFY"));
 
 		resultBuffer.append("<h1>Ergebnis der PDF-Metadatenbearbeitung mit PDFBox</h1>\n");
 		resultBuffer.append("<h2>zur Bearbeitung ausgewählte Datei: " + pdfEditRes.getLoadedFileName() + "</h2>\n");

@@ -67,7 +67,7 @@ public class JerseyServiceImpl {
 	public String getToolsHTML() {
 
 		StringBuffer sbVersion = new StringBuffer();
-		sbVersion.append(HtmlTemplate.getHtmlHead());
+		sbVersion.append(HtmlTemplate.getHtmlHead("Verwendete Werkzeuge — ValiFY"));
 		sbVersion.append("<ul>");
 		sbVersion.append("<li><b>veraPDF:</b> Version ");
 		sbVersion.append(VersionInfo.getInstance("verapdf").getVersionString() + "</li>");
@@ -128,7 +128,7 @@ public class JerseyServiceImpl {
 	public String getVeraPdfVersionHTML() {
 
 		StringBuffer sbVersion = new StringBuffer();
-		sbVersion.append(HtmlTemplate.getHtmlHead());
+		sbVersion.append(HtmlTemplate.getHtmlHead("Version veraPDF — ValiFY"));
 		// sbVersion.append("<h1>PDFA-Validierung mit veraPDF</h1>");
 		sbVersion.append("<ul>");
 		sbVersion.append("<li>Version der verwendeten veraPDF-Libraries: ");
@@ -197,7 +197,7 @@ public class JerseyServiceImpl {
 	public String getPdfaPilotVersionHTML() {
 
 		StringBuffer sbVersion = new StringBuffer();
-		sbVersion.append(HtmlTemplate.getHtmlHead());
+		sbVersion.append(HtmlTemplate.getHtmlHead("Version pdfaPilot — ValiFY"));
 		// sbVersion.append("<h1>PDFA-Validierung mit veraPDF</h1>");
 		sbVersion.append("<ul>");
 		sbVersion.append("<li>Version der verwendeten pdfaPilot-Libraries: ");
@@ -240,7 +240,7 @@ public class JerseyServiceImpl {
 	public String getPdfBoxVersionHTML() {
 
 		StringBuffer sbVersion = new StringBuffer();
-		sbVersion.append(HtmlTemplate.getHtmlHead());
+		sbVersion.append(HtmlTemplate.getHtmlHead("Version PDFbox — ValiFY"));
 		// sbVersion.append("<h1>PDFA-Validierung mit veraPDF</h1>");
 		sbVersion.append("<ul>");
 		sbVersion.append("<li>Version der verwendeten Apache PDFbox-Libraries: ");

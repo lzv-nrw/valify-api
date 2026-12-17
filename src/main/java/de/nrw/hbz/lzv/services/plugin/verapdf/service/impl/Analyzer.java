@@ -150,7 +150,7 @@ public class Analyzer extends de.nrw.hbz.lzv.services.impl.Analyzer {
 	@Override
 	public String getHtml() {
 
-		resultBuffer.append(HtmlTemplate.getHtmlHead());
+		resultBuffer.append(HtmlTemplate.getHtmlHead("Ergebnis der Analyse und Validierung mit veraPDF — ValiFY"));
 
 		resultBuffer.append("<h1>Ergebnis der Analyse und Validierung mit veraPDF</h1>\n");
 		resultBuffer.append("<h2>zur Analyse ausgewählte Datei: " + fileName + "</h2>\n");

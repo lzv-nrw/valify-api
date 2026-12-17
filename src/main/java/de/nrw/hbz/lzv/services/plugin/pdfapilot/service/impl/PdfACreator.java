@@ -158,7 +158,7 @@ public class PdfACreator extends de.nrw.hbz.lzv.services.impl.PdfACreator {
 	 */
 	@Override
 	public String getHtml() {
-		resultBuffer.append(HtmlTemplate.getHtmlHead());
+		resultBuffer.append(HtmlTemplate.getHtmlHead("Ergebnis der PDF/A-Erzeugung mit pdfaPilot — ValiFY"));
 
 		resultBuffer.append("<h1>Ergebnis der PDF/A-Erzeugung mit pdfaPilot</h1>\n");
 		resultBuffer.append("<h2>zur Konvertierung ausgewählte Datei: " + pdfaRes.getLoadedFileName() + "</h2>\n");
