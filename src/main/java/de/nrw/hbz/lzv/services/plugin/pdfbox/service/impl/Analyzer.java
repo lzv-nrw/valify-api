@@ -66,7 +66,8 @@ public class Analyzer extends de.nrw.hbz.lzv.services.impl.Analyzer {
 				String formatUrl = Version.getVersionUrl(version);
 
 				resultBuffer.append("<ul>\n<li style='margin-top:15px;'>").append("PDF-Version: ").append(version)
-						.append(", PRONOM-ID ").append("<a target='_blank' rel='noopener noreferrer' href='").append(formatUrl)
+						.append(", PRONOM-ID ")
+						.append("<a data-linktype='external' target='_blank' rel='noopener noreferrer' href='").append(formatUrl)
 						.append("'>").append(versionFormat).append("</a></li>\n</ul>\n");
 
 			}
