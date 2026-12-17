@@ -118,7 +118,7 @@ public class Analyzer extends de.nrw.hbz.lzv.services.impl.Analyzer {
 					}
 
 					for (Map.Entry<String, Integer> entry : errorCounts.entrySet()) {
-						pdfACompl.addError(entry.getValue(), entry.getKey());
+						pdfACompl.addError(entry.getValue(), entry.getKey(), "en");
 					}
 				}
 			}

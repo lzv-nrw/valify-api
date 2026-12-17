@@ -255,7 +255,7 @@ public class Analyzer extends de.nrw.hbz.lzv.services.impl.Analyzer {
 					try {
 						int count = Integer.parseInt(split[1]);
 						String description = split[2].trim();
-						pdfACompl.addError(count, description);
+						pdfACompl.addError(count, description, "de");
 					} catch (NumberFormatException e) {
 						log.error("Invalid PDF/A error output: " + line, e);
 					}

@@ -24,7 +24,8 @@ public class HtmlTemplate {
 	public static String getHtmlHead() {
 		MenuTemplate.initTemplate(MenuTemplate.VERAPDF);
 		StringBuffer headSb = new StringBuffer();
-		headSb.append("<html>\n" + "<head>\n" + "<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n"
+		headSb.append("<html lang=\"de\">\n" + "<head>\n"
+				+ "<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n"
 				+ "<link rel=\"stylesheet\" href=\"/lzv-jsp/css/default.css\" />\n"
 				+ "<link rel=\"stylesheet\" href=\"/lzv-jsp/fontawesome/css/all.min.css\">"
 				+ "<link rel=\"icon\" type=\"image/x-icon\" href=\"/lzv-jsp/images/favicon.png\">"

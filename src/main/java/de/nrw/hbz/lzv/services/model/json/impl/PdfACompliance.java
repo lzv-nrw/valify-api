@@ -38,7 +38,7 @@ public class PdfACompliance {
 	 * @param count number of Errors
 	 * @param count description of Error
 	 */
-	public void addError(int count, String description) {
+	public void addError(int count, String description, String lang) {
 
 		if (!pdfACompl.has("errors")) {
 			pdfACompl.put("errors", new JSONArray());
@@ -47,6 +47,7 @@ public class PdfACompliance {
 		JSONObject error = new JSONObject();
 		error.put("description", description);
 		error.put("count", count);
+		error.put("language", lang);
 
 		pdfACompl.getJSONArray("errors").put(error);
 	}
@@ -90,7 +91,7 @@ public class PdfACompliance {
 				htmlBuffer.append("<ul>");
 				for (int i = 0; i < errors.length(); i++) {
 					JSONObject error = errors.getJSONObject(i);
-					htmlBuffer.append("<li>").append(error.getString("description")).append(" (Anzahl: ")
+					htmlBuffer.append("<li>").append("<span lang=\"").append(error.getString("language")).append("\">").append(error.getString("description")).append("</span>").append(" (Anzahl: ")
 							.append(error.getInt("count")).append(")").append("</li>");
 				}
 				htmlBuffer.append("</ul>");
