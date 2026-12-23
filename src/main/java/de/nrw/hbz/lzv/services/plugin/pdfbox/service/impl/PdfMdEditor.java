@@ -479,7 +479,7 @@ public class PdfMdEditor extends de.nrw.hbz.lzv.services.impl.PdfMdEditor {
 			resultBuffer
 					.append("<h3 style=\"color: red;\">Bearbeitung fehlgeschlagen <i class=\"fa-solid fa-xmark\"></i></h3>\n");
 			if (pdfEditRes.getErrorMessage() != null && !pdfEditRes.getErrorClass().contains("IOException")) {
-				resultBuffer.append("<ul><li>Fehlermeldung: ").append(pdfEditRes.getErrorMessage()).append("</li>");
+				resultBuffer.append("<ul><li>Fehlermeldung: ").append("<span lang='en'>").append(pdfEditRes.getErrorMessage()).append("</span></li>");
 				resultBuffer.append(
 						"<li>Vorschlag: Die Datei zunächst in ein PDF/A-Datei umwandeln und anschließend erneut versuchen, die Metadaten zu bearbeiten.");
 				resultBuffer.append(
